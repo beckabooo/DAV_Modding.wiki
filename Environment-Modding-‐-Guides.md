@@ -1,0 +1,1 @@
+[Lighthouse Theme Editing](https://github.com/beckabooo/DAV_Modding/wiki/Lighthouse-Theme-Editing)
