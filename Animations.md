@@ -1,4 +1,4 @@
-#How to Swap Characters Animations
+# How to Swap Characters Animations
 **By Pinkydude**
 You can easily swaps animations with two clicks
 
