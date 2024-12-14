@@ -1,6 +1,6 @@
 # Textures
 
-[Armor and Clothing Texture Resource]([Armor and Clothing Texture Resource](https://www.nexusmods.com/dragonagetheveilguard/mods/602)
+[Armor and Clothing Texture Resource](https://www.nexusmods.com/dragonagetheveilguard/mods/602)
 
 [Companion and NPC Texture Resource](https://www.nexusmods.com/dragonagetheveilguard/mods/637)
 
