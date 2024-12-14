@@ -11,10 +11,6 @@ By Pina
 [Qunari Horn Texture Guide](https://github.com/gssmods/DAV-Modding-Guides/wiki/Qunari-Horn-Texture-Reference-Guide)
 By gssmods
 
-[Masks for Easier Tinting/Recoloring](https://www.nexusmods.com/dragonagetheveilguard/mods/592)
-
-[UV Map Layout Resource](https://www.nexusmods.com/dragonagetheveilguard/mods/820?tab=description)
-
 [Normal Map Editing](https://docs.google.com/document/u/0/d/1je-ESXXavDFx3lznDVjUlYPCf_tFm1bky3dwvNPXjsE/mobilebasic)
 
 [Making Scar Textures](https://docs.google.com/document/d/1m99B_jCWOeWOl8OXGYKByqPtdSuwjdx-rioovoe-6Fo/edit?tab=t.0 )
