@@ -9,7 +9,6 @@ Welcome to the DAV Modding wiki!
 # Assets
 * [Asset Resources](https://github.com/beckabooo/DAV_Modding/wiki/Asset-Resources) - Resources that have extracted assets or are helpful in finding assets
 * [Finding Specific Entries in a Long List of Objects](https://github.com/beckabooo/DAV_Modding/wiki/Finding-Specific-Entries-in-a-Long-List-of-Objects)
-* [Extracting Files]
 
 # Appearance Modding
 ### Texture Modding 
