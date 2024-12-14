@@ -10,3 +10,19 @@ Basic steps I do though:
 1. So we go open that root level and description file (a la swap guide). Keep it open. While it’s open navigate in your file explorer to your Luca accessories (or whatever you’re swapping in) and see what bundles it’s in by clicking the “bundles” tab in the bottom central window in FE. There will be all the bundles the item is referenced in. Idk what ones exactly you need but I usually do any that are like “factions”, “gameplay” or “rpg” and it’s been okay so far. So you can copy and paste them straight out of that window. Omit any win32/ or other prefixes that may show there, also don’t take the / after win32 that borked it for me earlier. Then once copy we look at our description file, still open. Look at the bundle line, click the plus, navigate to the line we just added and paste that bad boy in. 
 
 1. Rinse and repeat for other pieces until we create a beautiful monstrosity
+
+Speaking of mashups you can visually test them in the editor itself. In the scene tab, additional meshes.
+
+First click + so you get a drop down like in the image. + for each part you want to add to the viewport
+
+Have a skinnedmeshasset selected in your left panel, then click on the arrow > where it says null
+
+![image-3](https://github.com/user-attachments/assets/b4b36fe5-1a8b-44d8-b41d-c80b79881f50)
+
+Here is a file of fbprojects of some mash ups to check out and get started with: https://drive.google.com/drive/folders/157CdXGFsKP9w_zJk9gpLnYhLbtNcWU1D
+
+*note some of the files bundles are messy because these were also used for me to test some other random things. I’m a messy mod maker sorry. 
+
+The files are also names with acronyms of the faction items I used or the rook I originally created them for. Ex: VJ is veiljumper and mixes some of Bellaras gear like earrings with other outfits.
+
+Below are some images of the mash ups included in the files. Also you can find the accessories as hats file if you wish to see what accessories can become hats for your swaps or mash ups.
