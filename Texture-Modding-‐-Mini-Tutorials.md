@@ -1,15 +1,15 @@
 # Editing Textures on a 3D Model in Procreate
 **By Occuria**
-🔸Import your mesh files using .OBJ format. You can export them from FBX > OBJ within Blender (I then just send them through my email and download/import from there, but there are other methods too, this one just works for me)
-🔸Select the mesh piece you wish to apply your texture to
-🔸Select the little wrench icon on the top left
-🔸Select the "3D" cube tab if not already selected
-🔸Turn on "Show 2D Texture", the page will turn blank
-🔸Select the "+Add" tab
-🔸Select "Insert a Photo"
-🔸Choose your texture, let it import
-🔸It is now applied! 
-🔸Turn off "Show 2D Texture" to view it on the model.
+* 🔸Import your mesh files using .OBJ format. You can export them from FBX > OBJ within Blender (I then just send them through my email and download/import from there, but there are other methods too, this one just works for me)
+* 🔸Select the mesh piece you wish to apply your texture to
+* 🔸Select the little wrench icon on the top left
+* 🔸Select the "3D" cube tab if not already selected
+* 🔸Turn on "Show 2D Texture", the page will turn blank
+* 🔸Select the "+Add" tab
+* 🔸Select "Insert a Photo"
+* 🔸Choose your texture, let it import
+* 🔸It is now applied! 
+* 🔸Turn off "Show 2D Texture" to view it on the model.
 
 # Editing Textures with Alphas
 **By Beckaboo**
