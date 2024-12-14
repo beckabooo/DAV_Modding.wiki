@@ -2,14 +2,33 @@ Welcome to the DAV Modding wiki!
 
 # General Resources
 **Resources that are useful for all aspects of DAV modding**
+* [Using Mods with FMM](https://docs.google.com/document/d/1F6X8fjh6RS_IHX7cqx36lyhCEpLPZSYknki-M28w_K0/edit?tab=t.0#heading=h.kvak42tu0v94)
+* [Extracting Files](https://docs.google.com/document/d/1ZFrtaWY2Y6c_5ok9nxZ0aFhoFYPJr25b_wADC5kiNSU/edit?tab=t.0#heading=h.kvak42tu0v94)
 
+# Assets
 * [Asset Resources](https://github.com/beckabooo/DAV_Modding/wiki/Asset-Resources) - Resources that have extracted assets or are helpful in finding assets
+* [Finding Specific Entries in a Long List of Objects](https://github.com/beckabooo/DAV_Modding/wiki/Finding-Specific-Entries-in-a-Long-List-of-Objects)
+* [Extracting Files]
 
 # Appearance Modding
 ## Texture Modding 
 * [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Mini-Tutorials)
 * [Guides](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-Resources) - How to do different types of texture editing
 * [Resources](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Resources) - Resources that are related to finding/editing textures
+
+## Makeup
 * [Makeup](https://github.com/beckabooo/DAV_Modding/wiki/Makeup)
+
+## Mesh Swapping
 * [Mesh Swapping](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Swapping)
+
+## Gameplay
+* [Skill Swapping Guide](https://github.com/beckabooo/DAV_Modding/wiki/Skill-Swapping-Guide)
+* [Skill References](https://docs.google.com/spreadsheets/d/1psuHwGuXZE5cG-wA-wXOexCmaoICbHIN/edit?gid=1510138026#gid=1510138026)
+* [Primers and Detonators](https://github.com/beckabooo/DAV_Modding/wiki/Primers-and-Detonators)
+
+# Misc
+##Animations
+* [Animations](https://github.com/beckabooo/DAV_Modding/wiki/Animations)
+
 
