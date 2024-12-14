@@ -13,7 +13,7 @@ Welcome to the DAV Modding wiki!
 # Appearance Modding
 ### Texture Modding 
 * [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Mini-Tutorials)
-* [Guides](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-Resources) - How to do different types of texture editing
+* [Guides](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Guides) - How to do different types of texture editing
 * [Resources](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Resources) - Resources that are related to finding/editing textures
 
 ### Makeup
