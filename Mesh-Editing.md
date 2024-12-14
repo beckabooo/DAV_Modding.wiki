@@ -1,6 +1,9 @@
-[Blender Resources](https://github.com/beckabooo/DAV_Modding/wiki/Blender-Resources)
+#Resources and Guides
 
-## Skeletons for Exporting
+[Blender Resources](https://github.com/beckabooo/DAV_Modding/wiki/Blender-Resources)
+[Head Morphs](https://github.com/beckabooo/DAV_Modding/wiki/Head-Morphs)
+
+# Skeletons for Exporting
 
 _Rigs are located in TechAnim/Rigs_
 
