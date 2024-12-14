@@ -24,7 +24,7 @@ Welcome to the DAV Modding wiki!
 * [Mesh Swapping](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Swapping)
 
 ### Mesh Editing
-* 
+* [Mesh Editing](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Editing)
 
 # Gameplay
 * [Skill Swapping Guide](https://github.com/beckabooo/DAV_Modding/wiki/Skill-Swapping-Guide)
