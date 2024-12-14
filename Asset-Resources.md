@@ -9,6 +9,9 @@
 
 [Extracted Textures from UI](https://www.nexusmods.com/dragonagetheveilguard/mods/894)
 
+[Extracted Textures and Assets](https://drive.google.com/drive/folders/14Lml4W1K_03wtw00aIPSvbTpijlgDCDL)
+**By PinkyDude
+
 ![image](https://github.com/user-attachments/assets/3b7e80f1-7fbd-4ccd-9c84-32f76a42d16c)
 
 
