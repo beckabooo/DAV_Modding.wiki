@@ -1,6 +1,7 @@
-#Resources and Guides
+# Resources and Guides
 
 [Blender Resources](https://github.com/beckabooo/DAV_Modding/wiki/Blender-Resources)
+
 [Head Morphs](https://github.com/beckabooo/DAV_Modding/wiki/Head-Morphs)
 
 # Skeletons for Exporting
