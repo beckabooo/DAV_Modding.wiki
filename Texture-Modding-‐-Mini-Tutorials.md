@@ -23,3 +23,17 @@
 * Gimp: Paste into the decomposed RGB at the bottom as a new layer
 * Gimp: Recompose the image (Colors > Compose > Compose to RGBA)
 * Gimp: Export as .tga OR export as .png, checking the box to "Save values from transparent pixels"
+
+# AMMS Masks
+
+**AMMS mask channels:**
+* Red Channel - Ambient Occlusion
+* Green Channel - Cavity
+* Blue Channel - Metalness
+* Alpha Channel - Glossiness
+
+### AMBIENT OCCLUSION:
+ambient occlusion, in principle, is like bounce light and how much shadow the object creates just by being near things.
+like how there will be a shadow underneath a car in the bleakest and flattest of cloudy days. there's no directed light casting the shadow, theres just not much room under the car for ambient and bounce light to.....bounce into
+
+
