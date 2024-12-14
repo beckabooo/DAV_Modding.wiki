@@ -9,4 +9,5 @@ Welcome to the DAV Modding wiki!
 **Resources that are related to finding/editing textures**
 
 * [Texture Modding Resources](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-Resources)
+* [Makeup](https://github.com/beckabooo/DAV_Modding/wiki/Makeup)
 
