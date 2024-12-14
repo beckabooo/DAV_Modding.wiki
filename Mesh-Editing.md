@@ -5,7 +5,6 @@
 Rigs are located in TechAnim/Rigs
 
 **NPC**
-
 * RGZ - Humans etc.
 * HFG - Hezenkoss goggles
 * DRW - Dreadwolf
@@ -14,7 +13,6 @@ Rigs are located in TechAnim/Rigs
 * TNG - Manfred tongs
 
 **Gear**
-
 * BNC - Bianca
 * BCD - Bianca destroyed
 * BLS - Ballista
@@ -22,7 +20,6 @@ Rigs are located in TechAnim/Rigs
 * MBLS, TRT - Rogue turret?
 
 **Enemies**
-
 * BLB - Blight bulbs
 * HDG - Dragons
 * DPS - Deepstalker
@@ -34,7 +31,6 @@ Rigs are located in TechAnim/Rigs
 * GIL - Archdemon
 
 **Nature**
-
 * BRD - Birds
 * CAT - Cats
 * MAB - Mabari
@@ -44,6 +40,5 @@ Rigs are located in TechAnim/Rigs
 * NUG - Nugs
 
 **Other**
-
 * HND - Hand of Glory
 
