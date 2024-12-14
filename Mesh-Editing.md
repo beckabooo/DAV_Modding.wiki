@@ -1,6 +1,6 @@
 [Blender Resources](https://github.com/beckabooo/DAV_Modding/wiki/Blender-Resources)
 
-### Skeletons for Exporting
+## Skeletons for Exporting
 
 _Rigs are located in TechAnim/Rigs_
 
