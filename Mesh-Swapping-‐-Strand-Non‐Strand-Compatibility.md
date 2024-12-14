@@ -1,5 +1,3 @@
-# Strand/Non-Strand Compatibility
-
 **How to make stranded hair compatible with non stranded hair (in the description file for library mods):**
 
 You will need the strand bind asset bundle 
