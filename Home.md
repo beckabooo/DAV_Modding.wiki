@@ -10,4 +10,5 @@ Welcome to the DAV Modding wiki!
 
 * [Texture Modding Resources](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-Resources)
 * [Makeup](https://github.com/beckabooo/DAV_Modding/wiki/Makeup)
+* [Mesh Swapping](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Swapping)
 
