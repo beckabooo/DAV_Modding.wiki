@@ -3,12 +3,10 @@
 **How to make stranded hair compatible with non stranded hair (in the description file for library mods):**
 
 You will need the strand bind asset bundle 
-
-*(eg: characters/actors/morrigan/hair/models/f_har_morrigan_01_strandbindasset_bundlegenbp_autobundlegen) 
+* (eg: characters/actors/morrigan/hair/models/f_har_morrigan_01_strandbindasset_bundlegenbp_autobundlegen) 
 
 An NPC convo bundle from the same NPC you are replacing the hair with 
-
-*(so if you want Morrigan hair for Rook, you will need to find the bundle for Morrigan eg the strand hair & the npc convo like: livecine/npc_light/templates/namedcharacters(gp)/npclight_morrigan__convo_bundlegenbp_autobundlegen
+* (so if you want Morrigan hair for Rook, you will need to find the bundle for Morrigan eg the strand hair & the npc convo like: livecine/npc_light/templates/namedcharacters(gp)/npclight_morrigan__convo_bundlegenbp_autobundlegen
 
 Load order in the description file: 
 (I havent tested this any other way, but load order do affect the bundles so to be sure set it up like this in both "Bundles" and "Superbundles")
