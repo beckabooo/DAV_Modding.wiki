@@ -6,44 +6,44 @@ Rigs are located in TechAnim/Rigs
 
 **NPC**
 
-RGZ - Humans etc.
-HFG - Hezenkoss goggles
-DRW - Dreadwolf
-BCK - Manfred backpack
-GOG - Manfred goggles
-TNG - Manfred tongs
+* RGZ - Humans etc.
+* HFG - Hezenkoss goggles
+* DRW - Dreadwolf
+* BCK - Manfred backpack
+* GOG - Manfred goggles
+* TNG - Manfred tongs
 
 **Gear**
 
-BNC - Bianca
-BCD - Bianca destroyed
-BLS - Ballista
-CAN - Antaam cannon
-MBLS, TRT - Rogue turret?
+* BNC - Bianca
+* BCD - Bianca destroyed
+* BLS - Ballista
+* CAN - Antaam cannon
+* MBLS, TRT - Rogue turret?
 
 **Enemies**
 
-BLB - Blight bulbs
-HDG - Dragons
-DPS - Deepstalker
-GLN - Ghilannain?
-HWL - Gloom Howler
-OGR - Ogres
-RTL - Tentacles. Ghilannain also uses this.
-HMM - seems to be demons and venatori that can fly
-GIL - Archdemon
+* BLB - Blight bulbs
+* HDG - Dragons
+* DPS - Deepstalker
+* GLN - Ghilannain?
+* HWL - Gloom Howler
+* OGR - Ogres
+* RTL - Tentacles. Ghilannain also uses this.
+* HMM - seems to be demons and venatori that can fly
+* GIL - Archdemon
 
 **Nature**
 
-BRD - Birds
-CAT - Cats
-MAB - Mabari
-GRF - Griffons
-HAL - Halla
-HRS - Horse
-NUG - Nugs
+* BRD - Birds
+* CAT - Cats
+* MAB - Mabari
+* GRF - Griffons
+* HAL - Halla
+* HRS - Horse
+* NUG - Nugs
 
 **Other**
 
-HND - Hand of Glory
+* HND - Hand of Glory
 
