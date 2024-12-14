@@ -1,5 +1,4 @@
 [How to Swap NPC Hair](https://docs.google.com/document/d/1gvPCLmzzqGyFC0iMZpp_7Lb75MRw-8xWXqEgkAnCVxs/edit?tab=t.0#heading=h.tyjnpceyzpgl)
-
 **By Millica**
 
 [Mesh Swapping for the Inquisitor](https://www.nexusmods.com/dragonagetheveilguard/mods/1081)
