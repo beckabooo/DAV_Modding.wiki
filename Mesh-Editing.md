@@ -2,7 +2,7 @@
 
 ### Skeletons for Exporting
 
-Rigs are located in TechAnim/Rigs
+_Rigs are located in TechAnim/Rigs_
 
 **NPC**
 * RGZ - Humans etc.
