@@ -30,6 +30,9 @@ Welcome to the DAV Modding wiki!
 * [Skill References](https://docs.google.com/spreadsheets/d/1psuHwGuXZE5cG-wA-wXOexCmaoICbHIN/edit?gid=1510138026#gid=1510138026)
 * [Primers and Detonators](https://github.com/beckabooo/DAV_Modding/wiki/Primers-and-Detonators)
 
+# Environment
+
+
 # Misc
 ### Animations
 * [Animations](https://github.com/beckabooo/DAV_Modding/wiki/Animations)
