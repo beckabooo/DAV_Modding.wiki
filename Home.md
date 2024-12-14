@@ -21,7 +21,7 @@ Welcome to the DAV Modding wiki!
 
 ### Mesh Swapping
 * [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Swapping-%E2%80%90-Mini-Tutorials)
-* [Guides](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Swapping---Guides)
+* [Guides](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Swapping-%E2%80%90-Guides)
 * [Mash Ups](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Swapping-%E2%80%90-Mash-Ups)
 
 ### Mesh Editing
