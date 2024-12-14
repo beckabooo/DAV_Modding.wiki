@@ -1,3 +1,5 @@
+**By violadesdragons**
+
 Basic steps I do though:
 1. Find meshes I like (example lucanis accessories from his outfit 01). Open mesh to confirm its what I want. Leave folder open to come back shortly.
 
