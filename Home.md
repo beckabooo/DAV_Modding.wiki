@@ -11,24 +11,24 @@ Welcome to the DAV Modding wiki!
 * [Extracting Files]
 
 # Appearance Modding
-## Texture Modding 
+### Texture Modding 
 * [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Mini-Tutorials)
 * [Guides](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-Resources) - How to do different types of texture editing
 * [Resources](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Resources) - Resources that are related to finding/editing textures
 
-## Makeup
+### Makeup
 * [Makeup](https://github.com/beckabooo/DAV_Modding/wiki/Makeup)
 
-## Mesh Swapping
+### Mesh Swapping
 * [Mesh Swapping](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Swapping)
 
-## Gameplay
+# Gameplay
 * [Skill Swapping Guide](https://github.com/beckabooo/DAV_Modding/wiki/Skill-Swapping-Guide)
 * [Skill References](https://docs.google.com/spreadsheets/d/1psuHwGuXZE5cG-wA-wXOexCmaoICbHIN/edit?gid=1510138026#gid=1510138026)
 * [Primers and Detonators](https://github.com/beckabooo/DAV_Modding/wiki/Primers-and-Detonators)
 
 # Misc
-##Animations
+### Animations
 * [Animations](https://github.com/beckabooo/DAV_Modding/wiki/Animations)
 
 
