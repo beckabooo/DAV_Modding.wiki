@@ -1,5 +1,3 @@
-# Texture Guides
-
 [Tattoos](https://docs.google.com/document/u/0/d/1yPfiPpaDsvV-vG7EkPomoJWACDPlTmYLEPTAMqpe3Ak/mobilebasic)
 
 [Complexions](https://docs.google.com/document/d/1jOcygKagcp9izokhfkWd-glEgXn_mvlwFGz6ADHCmN4/edit?tab=t.0)
