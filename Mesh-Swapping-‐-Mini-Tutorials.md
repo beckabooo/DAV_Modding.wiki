@@ -1,3 +1,12 @@
+# Emmrich > Solas
+* Look for the mesh you're going to replace with. (I replaced Emmrich with Solas because I want to see him as Solas, so I used Solas's mesh)
+* Copy the bundle
+* Replace the Head_Preset and Body_Preset
+* Add an entry for every bundle you use in the Level > Root > RootLevel > RootLevel > description; add a new entry (+) to the "Bundle" and "Super Bundle"
+
+It works for Replacing Companions with NPCs
+
+# Strand/Non-Strand Compatibility
 **How to make stranded hair compatible with non stranded hair (in the description file for library mods):**
 
 You will need the strand bind asset bundle 
