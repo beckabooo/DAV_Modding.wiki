@@ -4,6 +4,7 @@ Welcome to the DAV Modding wiki!
 **Resources that are useful for all aspects of DAV modding**
 * [Using Mods with FMM](https://docs.google.com/document/d/1F6X8fjh6RS_IHX7cqx36lyhCEpLPZSYknki-M28w_K0/edit?tab=t.0#heading=h.kvak42tu0v94)
 * [Extracting Files](https://docs.google.com/document/d/1ZFrtaWY2Y6c_5ok9nxZ0aFhoFYPJr25b_wADC5kiNSU/edit?tab=t.0#heading=h.kvak42tu0v94)
+* [Filename Index](https://docs.google.com/spreadsheets/d/1igcKRzigoCDbw7lz17gzp4ss9h7MyV9OGds1FuK82-s/edit?gid=0#gid=0)
 
 # Assets
 * [Asset Resources](https://github.com/beckabooo/DAV_Modding/wiki/Asset-Resources) - Resources that have extracted assets or are helpful in finding assets
@@ -31,7 +32,8 @@ Welcome to the DAV Modding wiki!
 * [Primers and Detonators](https://github.com/beckabooo/DAV_Modding/wiki/Primers-and-Detonators)
 
 # Environment
-
+* [Guides](https://github.com/beckabooo/DAV_Modding/wiki/Environment-Modding-%E2%80%90-Guides)- How to do different types of environment editing
+* [References](https://github.com/beckabooo/DAV_Modding/wiki/Environment-Modding-%E2%80%90-References) - Resources that are related to finding/editing environments
 
 # Misc
 ### Animations
