@@ -11,6 +11,8 @@ Welcome to the DAV Modding wiki!
 * [Finding Specific Entries in a Long List of Objects](https://github.com/beckabooo/DAV_Modding/wiki/Finding-Specific-Entries-in-a-Long-List-of-Objects)
 
 # Appearance Modding
+* [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Appearance-Modding-%E2%80%90-Mini-Tutorials)
+
 ### Texture Modding 
 * [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Mini-Tutorials)
 * [Guides](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Guides) - How to do different types of texture editing
@@ -26,9 +28,6 @@ Welcome to the DAV Modding wiki!
 
 ### Mesh Editing
 * [Mesh Editing](https://github.com/beckabooo/DAV_Modding/wiki/Mesh-Editing)
-
-### Generic 
-* [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Appearance-Modding-%E2%80%90-Mini-Tutorials)
 
 # Gameplay
 * [Skill Swapping Guide](https://github.com/beckabooo/DAV_Modding/wiki/Skill-Swapping-Guide)
