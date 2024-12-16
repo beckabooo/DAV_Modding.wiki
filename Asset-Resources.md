@@ -22,7 +22,7 @@
 
 # Other
 
-[IDs and Tags](https://docs.google.com/spreadsheets/d/1890QAQVtoNQlNslxUhg67OeI4W9Dld6Mo6j1mpQdEuo/edit?gid=0#gid=0)
+[The Veilguard Tags, IDs, References Project](https://docs.google.com/spreadsheets/d/1J1NNZ8wUlOgRvYRPc0BgwLW2sZy8z3WtJ6NFG2jZ08U/edit?usp=sharing)
 [Make Up Reference (Eyeshadow)](https://docs.google.com/document/d/12BmoN3nJOUogNBJorLCOT5NI3IVgfxbG2xMORLcaxI8/edit?usp=sharing)
 
 
