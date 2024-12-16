@@ -18,11 +18,13 @@
 
 # Gameplay
 [Companion Abilities and Conditions](https://docs.google.com/spreadsheets/d/1S9PQa03_SDbfoU6KZ33ap4e9wneCKIHu1cd9MxjXx2E/edit?gid=0#gid=0)
+
 [Skill References](https://docs.google.com/spreadsheets/d/1psuHwGuXZE5cG-wA-wXOexCmaoICbHIN/edit?gid=1510138026#gid=1510138026)
 
 # Other
 
 [The Veilguard Tags, IDs, References Project](https://docs.google.com/spreadsheets/d/1J1NNZ8wUlOgRvYRPc0BgwLW2sZy8z3WtJ6NFG2jZ08U/edit?usp=sharing)
+
 [Make Up Reference (Eyeshadow)](https://docs.google.com/document/d/12BmoN3nJOUogNBJorLCOT5NI3IVgfxbG2xMORLcaxI8/edit?usp=sharing)
 
 
