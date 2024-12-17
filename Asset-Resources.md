@@ -29,6 +29,7 @@
 * Ability References
 * Character Archetypes
 * Questgraphs, Quest IDs and Exploration Phases
+* Stat Keys
 * Misc stuff
 
 [Make Up Reference (Eyeshadow)](https://docs.google.com/document/d/12BmoN3nJOUogNBJorLCOT5NI3IVgfxbG2xMORLcaxI8/edit?usp=sharing)
