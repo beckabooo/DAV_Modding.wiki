@@ -2,6 +2,8 @@
 
 If you want to take better screenshots than what the in game Photomode offers, this is the place to start! 
 
+You can view the original tutorial [here](https://opm.fransbouma.com/igcsdof.htm) for more details
+
 **VIDEO PROCESS**: https://www.youtube.com/watch?v=AqFrp9A22-8
 
 > You will need: 
