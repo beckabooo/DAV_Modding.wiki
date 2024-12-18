@@ -13,10 +13,10 @@ Detonator hashes:
 * detonates weakened: 3322374946
 
 further unsuccesful but potentionally useful findings:
-primers and detonators seem to have separate detonation timelines and damagedata (mostly? not all?)
-Detionation_timeline is for detonators, Detonate_timeline is for primers
-I looked at what referenced these files (actionbundle, networkregistry) and copied anything that had to do with detionations/primers/status effects from a primer skill (entropic sphere) to a non-primer skill (arcane shot)
-it did nothing 😦
-the editor didn't crash! 😄
+* primers and detonators seem to have separate detonation timelines and damagedata (mostly? not all?)
+* Detionation_timeline is for detonators, Detonate_timeline is for primers
+* I looked at what referenced these files (actionbundle, networkregistry) and copied anything that had to do with detionations/primers/status effects from a primer skill (entropic sphere) to a non-primer skill (arcane shot)
+* it did nothing 😦
+* the editor didn't crash! 😄
 
 ![image](https://github.com/user-attachments/assets/54124664-e167-4d9f-8061-8ec34e88b98d)
