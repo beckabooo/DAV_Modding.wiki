@@ -7,7 +7,7 @@ Welcome to the DAV Modding wiki!
 * [Filename Index](https://docs.google.com/spreadsheets/d/1igcKRzigoCDbw7lz17gzp4ss9h7MyV9OGds1FuK82-s/edit?gid=0#gid=0)
 
 # Tools Tutorials
-* Otis
+* [ReShade & Otis Camera Tools for Screenshots](https://github.com/beckabooo/DAV_Modding/wiki/ReShade-&-Otis-Camera-Tools)
 
 # Assets
 * [Asset Resources](https://github.com/beckabooo/DAV_Modding/wiki/Asset-Resources) - Resources that have extracted assets or are helpful in finding assets
