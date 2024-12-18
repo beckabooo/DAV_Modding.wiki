@@ -14,6 +14,7 @@ Welcome to the DAV Modding wiki!
 * [Finding Specific Entries in a Long List of Objects](https://github.com/beckabooo/DAV_Modding/wiki/Finding-Specific-Entries-in-a-Long-List-of-Objects)
 
 # Appearance Modding
+* [How to Make Swap Mods Compatible With Each Other](https://docs.google.com/document/d/1bW52AD58uDUxW_tSBNnAPbkRvKw9UkD14B6jWn-i6WY/edit?tab=t.0)
 * [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Appearance-Modding-%E2%80%90-Mini-Tutorials)
 
 ### Texture Modding 
