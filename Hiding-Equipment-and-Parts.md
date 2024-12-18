@@ -1,7 +1,7 @@
 **written by Metamancer**
 
 ***
-## Hiding Parts
+## Hiding Specific Parts of Armor
 Coming Soon
 
 ## Hiding Entire Equipment
