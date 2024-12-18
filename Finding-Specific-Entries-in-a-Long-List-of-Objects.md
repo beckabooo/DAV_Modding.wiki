@@ -21,6 +21,7 @@ And you really don’t want to open all these entries one by one to find where E
 ![05](https://github.com/user-attachments/assets/34a9c716-b73f-4683-9303-8380a59f6fd0)
 
 5. Now copy and search for the guid, and its index will be right next to it
+
 (I happened to pick the item that would have been at the top of the list anyway. Figures.)
 
 ![06](https://github.com/user-attachments/assets/015c8137-3540-4173-b38d-4086684e4708)
