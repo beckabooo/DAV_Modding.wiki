@@ -6,6 +6,9 @@ Welcome to the DAV Modding wiki!
 * [Extracting Files](https://docs.google.com/document/d/1ZFrtaWY2Y6c_5ok9nxZ0aFhoFYPJr25b_wADC5kiNSU/edit?tab=t.0#heading=h.kvak42tu0v94)
 * [Filename Index](https://docs.google.com/spreadsheets/d/1igcKRzigoCDbw7lz17gzp4ss9h7MyV9OGds1FuK82-s/edit?gid=0#gid=0)
 
+# Tools Tutorials
+* Otis
+
 # Assets
 * [Asset Resources](https://github.com/beckabooo/DAV_Modding/wiki/Asset-Resources) - Resources that have extracted assets or are helpful in finding assets
 * [Finding Specific Entries in a Long List of Objects](https://github.com/beckabooo/DAV_Modding/wiki/Finding-Specific-Entries-in-a-Long-List-of-Objects)
