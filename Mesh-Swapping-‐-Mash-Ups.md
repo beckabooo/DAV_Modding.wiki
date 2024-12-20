@@ -1,5 +1,8 @@
 [More in Depth Tutorial](https://docs.google.com/document/d/1Z6fr--87rMQ-PPAMVFiUwP393Ld6MqkYGieaCFA1n80/edit?tab=t.0#heading=h.1fgqpzxzdj92)
+# Resources
+[Mesh Parts and Slots](https://docs.google.com/spreadsheets/d/1ZFLn-zG-F8KhoK8Rffp6dPoJGrG69a3Ut4PxaC0PQXI/edit?gid=1895770959#gid=1895770959) - Excel with pictures of different mesh parts, where to find them in Frosty Editor, and which slot they are in 
 
+# Basic Tutorial
 **By violadesdragons**
 
 Basic steps I do though:
