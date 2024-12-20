@@ -1,4 +1,4 @@
-Welcome to the DAV Modding wiki!
+Welcome to the Dragon Age: The Veilguard Modding wiki!
 
 # General Resources
 **Resources that are useful for all aspects of DAV modding**
