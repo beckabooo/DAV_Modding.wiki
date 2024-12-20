@@ -1,3 +1,5 @@
+[More in Depth Tutorial](https://docs.google.com/document/d/1Z6fr--87rMQ-PPAMVFiUwP393Ld6MqkYGieaCFA1n80/edit?tab=t.0#heading=h.1fgqpzxzdj92)
+
 **By violadesdragons**
 
 Basic steps I do though:
