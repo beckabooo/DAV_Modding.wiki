@@ -9,6 +9,7 @@ Welcome to the Dragon Age: The Veilguard Modding wiki!
 
 # Tools Tutorials
 * [ReShade & Otis Camera Tools for Screenshots](https://github.com/beckabooo/DAV_Modding/wiki/ReShade-&-Otis-Camera-Tools)
+* [Introduction to Hex Editing (HxD)](https://github.com/beckabooo/DAV_Modding/wiki/Introduction-to-Hex-Editing-(HxD))
 
 # Assets
 * [Asset Resources](https://github.com/beckabooo/DAV_Modding/wiki/Asset-Resources) - Resources that have extracted assets or are helpful in finding assets
