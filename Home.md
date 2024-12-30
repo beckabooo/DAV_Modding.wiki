@@ -17,7 +17,9 @@ Welcome to the Dragon Age: The Veilguard Modding wiki!
 
 # Appearance Modding
 * [How to Make Swap Mods Compatible With Each Other](https://docs.google.com/document/d/1bW52AD58uDUxW_tSBNnAPbkRvKw9UkD14B6jWn-i6WY/edit?tab=t.0)
+  * [Custom Swap Library Video Tutorial](https://www.youtube.com/watch?v=cFwBrk5mD8Q)
 * [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Appearance-Modding-%E2%80%90-Mini-Tutorials)
+* [Alpha Channel Shader Tutorial](https://www.youtube.com/watch?v=Sr64j23o8lw)
 
 ### Texture Modding 
 * [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Mini-Tutorials)
