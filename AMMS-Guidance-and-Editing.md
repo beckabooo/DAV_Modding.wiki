@@ -1,5 +1,4 @@
-# AMMS_MASK Editing Guide
-written by Metamancer
+**AMMS_MASK Editing Guide written by Metamancer**
 
 ## Overview
 This guide provides an introduction to editing the AMMS_MASK texture file in Dragon Age for The Veilguard. It covers the file's purpose, its components, and instructions on how to adjust it for a specific look, with an example modification to remove a purple tint from metallic armor sections.
