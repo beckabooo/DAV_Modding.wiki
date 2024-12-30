@@ -24,6 +24,7 @@ Welcome to the Dragon Age: The Veilguard Modding wiki!
 ### Texture Modding 
 * [Mini Tutorials](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Mini-Tutorials)
 * [Guides](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Guides) - How to do different types of texture editing
+* [AMMS_MASK Editing](https://github.com/beckabooo/DAV_Modding/wiki/AMMS-Guidance-and-Editing) - Understanding AMMS and how to use it to recolor armors
 * [Resources](https://github.com/beckabooo/DAV_Modding/wiki/Texture-Modding-%E2%80%90-Resources) - Resources that are related to finding/editing textures
 
 ### Makeup
