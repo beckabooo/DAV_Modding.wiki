@@ -5,7 +5,7 @@ Welcome to the Dragon Age: The Veilguard Modding wiki!
 * [Using Mods with FMM](https://docs.google.com/document/d/1F6X8fjh6RS_IHX7cqx36lyhCEpLPZSYknki-M28w_K0/edit?tab=t.0#heading=h.kvak42tu0v94)
 * [Extracting Files](https://docs.google.com/document/d/1ZFrtaWY2Y6c_5ok9nxZ0aFhoFYPJr25b_wADC5kiNSU/edit?tab=t.0#heading=h.kvak42tu0v94)
 * [Filename Index](https://docs.google.com/spreadsheets/d/1igcKRzigoCDbw7lz17gzp4ss9h7MyV9OGds1FuK82-s/edit?gid=0#gid=0)
-* [Mod Bounty Board](https://github.com/metamancer/DAVModdersResource/discussions/1#discussion-7715498) - place to submit mod requests and look for mod requests to complete
+* [Mod Requests aka Thread Market](https://discord.com/channels/1322742362434437131/1322757291929239603) - place to submit mod requests and look for mod requests to complete
 
 # Tools Tutorials
 * [ReShade & Otis Camera Tools for Screenshots](https://github.com/beckabooo/DAV_Modding/wiki/ReShade-&-Otis-Camera-Tools)
