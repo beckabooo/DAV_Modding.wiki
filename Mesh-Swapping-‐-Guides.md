@@ -12,3 +12,5 @@
 [How to Swap Mesh](https://www.nexusmods.com/dragonagetheveilguard/mods/751)
 
 [Mesh Swap Tutorial](https://www.nexusmods.com/dragonagetheveilguard/mods/742)
+
+[Weapon Appearance Swapping](https://docs.google.com/document/d/1EVX6bE4ZM4qka9keZ9WtsoxDbJr3eBMALUrtg1nBBJs/edit?usp=sharing)
