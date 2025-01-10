@@ -12,6 +12,7 @@ oh and make sure you are editing the shader: materials-> [1]-> material variatio
 # Changing Rook's Height
 ### **By Frost**
 
+[Sample Project and FB Mod](https://drive.google.com/drive/folders/1EYNRLsri6TwDLUpVtfzi4E59hb0asVaR?usp=sharing)
  Its a timeline mod that only affects rook. again to be clear this would mess up your cutscenes by a lot depending on the value above or below 1.
 
 so if you open the fproject, you'll see only 1 modified file. its all_general_passive_timeline. Open that and in Actions: youll be editing entry 1, 2 and 3 ( you have to leave entry 0 alone).
@@ -25,5 +26,5 @@ there is a float value for the body's height, but it still cant go over the max 
 Entries 2 and 3 are vec3 values (xyz), basically changing the length of spine bones. This is a bit better at not affecting cutscenes, since your not really scaling anything else.  you'll want to go to, valueprovider->transform->translation. this one is a bit of personal taste thing, so change the X values in small increments.
 ![image](https://github.com/user-attachments/assets/dd5b0b19-a243-4f40-9b39-0077ed48e613)
 
-[Sample Project and FB Mod](https://drive.google.com/drive/folders/1EYNRLsri6TwDLUpVtfzi4E59hb0asVaR?usp=sharing)
+
 
