@@ -13,7 +13,8 @@ oh and make sure you are editing the shader: materials-> [1]-> material variatio
 ### **By Frost**
 
 [Sample Project and FB Mod](https://drive.google.com/drive/folders/1EYNRLsri6TwDLUpVtfzi4E59hb0asVaR?usp=sharing)
- Its a timeline mod that only affects rook. again to be clear this would mess up your cutscenes by a lot depending on the value above or below 1.
+
+Its a timeline mod that only affects rook. again to be clear this would mess up your cutscenes by a lot depending on the value above or below 1.
 
 so if you open the fproject, you'll see only 1 modified file. its all_general_passive_timeline. Open that and in Actions: youll be editing entry 1, 2 and 3 ( you have to leave entry 0 alone).
 ![image](https://github.com/user-attachments/assets/0d7dbdfe-2044-4f6a-8cda-2862c22daf6d)
