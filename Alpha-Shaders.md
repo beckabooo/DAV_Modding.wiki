@@ -1,3 +1,3 @@
 * [Alpha Channel Shader Tutorial](https://www.youtube.com/watch?v=Sr64j23o8lw) - Youtube Video
 
-* [Walkthrough Guide for Hex Editing/Alpha Shader Manipulation](https://drive.google.com/file/d/1ygqTP6PK8YLMWXZYI0kRlIXgwLhhe5_G/view?usp=sharing) - Video
+* [Walkthrough Guide for Hex Editing/Alpha Shader Manipulation](https://discord.com/channels/1322742362434437131/1323021106856333343/1327022170068746383) - Video by [Christeeenith](https://next.nexusmods.com/profile/christeeenith)
