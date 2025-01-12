@@ -1,15 +1,25 @@
 # Editing Textures on a 3D Model in Procreate
 **By Occuria**
-* Import your mesh files using .OBJ format. You can export them from FBX > OBJ within Blender (I then just send them through my email and download/import from there, but there are other methods too, this one just works for me)
-* Select the mesh piece you wish to apply your texture to
-* Select the little wrench icon on the top left
+* Extract mesh files and convert from FBX to OBJ
+* Import your mesh files into Procreate by drag and dropping or selecting it upon prompt
+* On the right side layers menu, select the mesh piece you wish to apply your texture to
+* In the drop down of said layer named "Base Layer", select the little 3D cube 
+* Select the "Color" box
+* In the top left menu, select the little wrench icon
 * Select the "3D" cube tab if not already selected
 * Turn on "Show 2D Texture", the page will turn blank
 * Select the "+Add" tab
-* Select "Insert a Photo"
+* Select "Insert a Photo/File"
 * Choose your texture, let it import
 * It is now applied! 
-* Turn off "Show 2D Texture" to view it on the model.
+* Repeat these steps to add your Normal and  Metallic maps
+* Turn off "Show 2D Texture" to view it on the 3D model.
+
+You can draw directly onto the 2D texture or the 3D model itself. Drawing on the 3D model itself may result in a more distorted image. 
+
+**DISCLOSURE**:
+
+_While the texture files themselves (not added to a 3D mesh) will import to Procreate with 4k res, if your iPad is not strong enough to support a huge load, your 3D mesh import will revert to a 2k res size, instead of 4k. So it's best to keep that in mind when making tiny edits or designs._
 
 # Editing Textures with Alphas
 **By Beckaboo**
