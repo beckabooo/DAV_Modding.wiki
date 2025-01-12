@@ -1,3 +1,8 @@
+## **✦ Blender Cheat Sheets ✦**
+
+* [**Keyboard Shortcuts**](https://quickref.me/blender.html)
+
+
 ## Nodes for Opening Textures in Blender
 
 (should work for every appearance/armor in the game)
