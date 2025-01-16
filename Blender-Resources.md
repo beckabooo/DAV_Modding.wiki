@@ -2,6 +2,10 @@
 
 * [**Keyboard Shortcuts**](https://quickref.me/blender.html)
 
+## **✦ Tutorials ✦**
+
+[**Blender & Mesh Editing for DAV**](https://www.youtube.com/watch?v=6jqCoe1mr2c&t=106s)
+
 
 ## Nodes for Opening Textures in Blender
 
