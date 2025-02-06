@@ -12,7 +12,7 @@ The `AMMS_MASK` file is a texture map used in Dragon Age to define the material 
 > You should always export `AMMS_MASK` files as `.tga` from Frosty Editor
 
 ### Channels Breakdown:
-- **Red Channel**: Specular Intensity – Determines the shininess of the material.
+- **Red Channel**: Shininess – Determines the specular intensity of the material.
 - **Green Channel**: Glossiness – Controls how focused or spread out the shine appears.
 - **Blue Channel**: Metalness – Defines the degree of metallic reflection for the material.
 - **Alpha Channel**: Emissive Mask – Used for glowing or emissive effects (if applicable).
