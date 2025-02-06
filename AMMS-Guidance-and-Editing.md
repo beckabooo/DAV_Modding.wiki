@@ -8,6 +8,9 @@ This guide provides an introduction to editing the AMMS_MASK texture file in Dra
 ## What is the AMMS_MASK Texture File?
 The `AMMS_MASK` file is a texture map used in Dragon Age to define the material properties of armor and other assets. It works by assigning different properties to specific channels within the texture.
 
+> [!IMPORTANT]
+> You should always export `AMMS_MASK` files as `.tga` from Frosty Editor
+
 ### Channels Breakdown:
 - **Red Channel**: Specular Intensity – Determines the shininess of the material.
 - **Green Channel**: Glossiness – Controls how focused or spread out the shine appears.
