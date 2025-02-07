@@ -1,5 +1,8 @@
 **AMMS_MASK Editing Guide written by [Metamancer](https://next.nexusmods.com/profile/metamancer)**
 
+> [!NOTE]
+> Remember that not all definitions will work as standard when it comes to modding a game that wasn't intended to be changed. Results can vary and should be considered when working on specific projects.
+
 ## Overview
 This guide provides an introduction to editing the AMMS_MASK texture file in Dragon Age for The Veilguard. It covers the file's purpose, its components, and instructions on how to adjust it for a specific look, with an example modification to remove a purple tint from metallic armor sections.
 
@@ -53,6 +56,7 @@ Below is an example from the warrior deluxe edition armor AMMS_MASK demonstratin
 
 ---
 
-Editing the `AMMS_MASK` texture allows for significant improvements in material realism. By understanding its channel properties and testing modifications, you can achieve desired visual outcomes, such as eliminating unwanted tints or creating entirely new material effects.
+### More about Materials
+This is another explanation of what color channels do what.
+![image](https://github.com/user-attachments/assets/88f50fcf-205e-482c-962e-e35624a750b1)
 
-Feel free to reach out with questions or share your findings.
