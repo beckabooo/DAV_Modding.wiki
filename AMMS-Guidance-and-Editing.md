@@ -1,8 +1,5 @@
 **AMMS_MASK Editing Guide written by [Metamancer](https://next.nexusmods.com/profile/metamancer)**
 
-> [!NOTE]
-> Remember that not all definitions will work as standard when it comes to modding a game that wasn't intended to be changed. Results can vary and should be considered when working on specific projects.
-
 ## Overview
 This guide provides an introduction to editing the AMMS_MASK texture file in Dragon Age for The Veilguard. It covers the file's purpose, its components, and instructions on how to adjust it for a specific look, with an example modification to remove a purple tint from metallic armor sections.
 
@@ -12,13 +9,13 @@ This guide provides an introduction to editing the AMMS_MASK texture file in Dra
 The `AMMS_MASK` file is a texture map used in Dragon Age to define the material properties of armor and other assets. It works by assigning different properties to specific channels within the texture.
 
 > [!IMPORTANT]
-> You should always export `AMMS_MASK` files as `.tga` from Frosty Editor
+> It is recommended that you export `AMMS_MASK` files as `.tga` from Frosty Editor
 
 ### Channels Breakdown:
 - **Red Channel**: Shininess – Determines the specular intensity of the material.
 - **Green Channel**: Glossiness – Controls how focused or spread out the shine appears.
 - **Blue Channel**: Metalness – Defines the degree of metallic reflection for the material.
-- **Alpha Channel**: Emissive Mask – Used for glowing or emissive effects (if applicable).
+- **Alpha Channel**: Emmissive – Used for glowing or emissive effects (if applicable) by industry standard, however in DA:tV mod making, some have found that changing this (the transparency) can directly impact how glossy a texture may appear. Keep this in mind when making edits.
 
 ---
 
