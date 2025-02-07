@@ -1,6 +1,7 @@
 ## **✦ Blender Cheat Sheets ✦**
 
 * [**Keyboard Shortcuts**](https://quickref.me/blender.html)
+* [**Blender 3.6 UI Layout Guide**](https://www.youtube.com/watch?v=xpo0mpy5BHs)
 
 ## **✦ Tutorials ✦**
 
